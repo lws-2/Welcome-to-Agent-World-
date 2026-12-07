@@ -1,0 +1,7 @@
+name: git_use_test
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pillow>=10.1
+  - tk
