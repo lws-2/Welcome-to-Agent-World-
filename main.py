@@ -15,6 +15,7 @@ TITLE = "Welcome to Agent world"
 GREETING_LINES = ("Hello, Welcome to", "Agent World!")
 FRAME_MS = 24
 
+#test_for git blame
 
 @dataclass(slots=True)
 class GlyphDot:
